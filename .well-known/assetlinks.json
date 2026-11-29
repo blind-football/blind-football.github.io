@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.bllindfootball",
+      "sha256_cert_fingerprints": [
+        "AD:99:A8:25:26:7D:7A:01:23:AF:28:29:CC:92:CB:1B:46:86:E9:35:4B:22:DE:52:36:B3:CA:BB:F7:B6:CB:6D"
+      ]
+    }
+  }
+]

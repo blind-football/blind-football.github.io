@@ -1,9 +1,24 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.example.bllindfootball",
+      "sha256_cert_fingerprints": [
+        "9F:9E:8E:EF:03:59:DA:4A:6C:25:39:8F:52:90:D3:16:16:15:F1:12:46:2F:32:75:34:09:AC:A7:59:87:0B:5C",
+        "AD:99:A8:25:26:7D:7A:01:23:AF:28:29:CC:92:CB:1B:46:86:E9:35:4B:22:DE:52:36:B3:CA:BB:F7:B6:CB:6D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.kickoff.blindfootball",
       "sha256_cert_fingerprints": [
         "AD:99:A8:25:26:7D:7A:01:23:AF:28:29:CC:92:CB:1B:46:86:E9:35:4B:22:DE:52:36:B3:CA:BB:F7:B6:CB:6D"
       ]
